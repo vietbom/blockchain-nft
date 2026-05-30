@@ -1,4 +1,4 @@
-smart-contracts/*.env
+smart-contracts/.env
 smart-contracts/node_modules/
 smart-contracts/artifacts/
 smart-contracts/cache/
