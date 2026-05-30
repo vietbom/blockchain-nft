@@ -1,0 +1,7 @@
+smart-contracts/*.env
+smart-contracts/node_modules/
+smart-contracts/artifacts/
+smart-contracts/cache/
+backend/node_modules/
+backend/.env
+frontend/.env
